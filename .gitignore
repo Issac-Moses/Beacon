@@ -1,0 +1,23 @@
+# Build artifacts
+dist/
+build/
+*.spec
+# Keep beacon.spec if user wants to version it, but usually spec is good to have. I'll keep it.
+# Actually, I'll remove *.spec from ignore, but ignore the folder if any
+__pycache__/
+*.pyc
+
+# Runtime files
+screen.png
+command.wav
+command.wav.txt
+gemini_key.txt
+
+# Environment
+.env
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,7 @@
+requests==2.31.0
+mss==9.0.1
+pyaudio==0.2.13
+vosk==0.3.45
+pystray==0.19.5
+Pillow==10.2.0
+pyinstaller==6.17.0
