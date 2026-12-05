@@ -16,6 +16,15 @@
 
 ---
 
+## 🖼️ First run
+
+<img src="docs/setup.png" alt="Beacon first-run setup" width="420">
+
+On first launch Beacon asks for a Gemini API key and stores it locally. Nothing else
+needs configuring — both models ship with the repo.
+
+---
+
 ## 🚀 Overview
 
 **Beacon** is a powerful desktop assistant designed to be your intelligent companion on Windows. Unlike standard voice assistants, Beacon combines offline wake-word detection with state-of-the-art vision capabilities.
@@ -26,7 +35,7 @@ It can **see your screen**, allowing you to ask context-aware questions about wh
 
 - **👀 Vision-Enabled**: Takes intelligent screenshots to understand your context when you ask questions.
 - **🔒 Private Wake Word**: Uses **Vosk** for fully offline, on-device detection of "Hey Beacon". No audio leaves your device until you activate it.
-- **🧠 Advanced AI**: Powered by **Google Gemini 1.5 Flash**, offering lightning-fast and multimodal responses.
+- **🧠 Advanced AI**: Powered by **Google Gemini 2.5 Flash**, offering lightning-fast and multimodal responses.
 - **🗣️ High-Accuracy Speech**: Integrates **Whisper.cpp** for industry-leading speech recognition.
 - **🎒 Portable**: Available as a standalone `.exe` that runs on any Windows PC without installation.
 - **⚡ Lightweight**: Sits quietly in your system tray, using minimal resources until summoned.
@@ -53,6 +62,9 @@ If you prefer to run from source or contribute to development:
 - Python 3.9 or higher
 - [Gemini API Key](https://aistudio.google.com/app/apikey)
 - Microphone
+
+> `pyaudio` ships as a prebuilt wheel on Windows and macOS. On Linux you need
+> `sudo apt install portaudio19-dev python3-dev` first.
 
 ### Steps
 
